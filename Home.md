@@ -1,4 +1,6 @@
-# Intro
+# Simple Code discription
+
+## Intro
 
 본 프로젝트는 기상, 지형, 인적 데이터를 이용하여 강원도의 산불 발생 확률을 예측하여 확률맵을 생성하는 프로젝트입니다.
 
@@ -8,7 +10,7 @@ Readme에는 자세한 코드 설명은 기재하지 않았으며, 단순 실행
 
 wiki에는 각 코드의 구성과 어떻게 동작되는지를 확인하실 수 있습니다.
 
-# 사전 세팅<br>
+## 사전 세팅<br>
 
 **본 프로젝트를 실행하기 위해서는 사전세팅이 필요하다.**
 
@@ -24,7 +26,7 @@ imagesize=24(24권장, 32는 실험안해봤음)
 2.data/ASOS_Hr에 [구글드라이브](https://drive.google.com/file/d/1KfERjVehpwHckMcY6gKZHB8tRyKIegVM/view?usp=drive_link)에 업로드 되어 있는 파일 다운로드 받아 압축해제. <br>
 3.data/geo_data에 [구글드라이브](https://drive.google.com/file/d/1Kew7kQTDRqo_X_-T-rW06XjGvHvlBEMm/view?usp=drive_link)에 업로드 되어 있는 raw 파일 다운로드받아 압축해제
  
-# [tabular_dataset.py] description
+## [tabular_dataset.py] description
 **`tabular_dataset.py`는 정형데이터를 수집 및 전처리하는 함수들이 담겨있는 파일입니다.** <br>
 **train_model.py를 실행할시 자동적으로 수행됩니다. <br> -> 단 초기 실행시에는 모든 데이터를 크롤링 혹은 수집하고 보간하는 작업까지 진행되기 때문에 대략 2일정도 소요됩니다. <br>**
 
@@ -52,7 +54,7 @@ imagesize=24(24권장, 32는 실험안해봤음)
 `def main`
 : 데이터를 크롤링(collect_climate), 기상데이터를 보간(utils.py-idw), 산불발생지점 인덱싱(utils-findfireloc),산불발생지점 기상데이터수집(get_climate)를 진행하고 최종 데이터셋을 합쳐줍니다.
 
-# [image_dataset.py] description
+## [image_dataset.py] description
 **`image_dataset.py`는 지형 데이터와 인적데이터를 수집 및 입력형식에 맞춰주는 함수들을 모아놓았습니다.**
 
 `def crop_imges`
@@ -76,7 +78,7 @@ imagesize=24(24권장, 32는 실험안해봤음)
 `make_test_image_data`
 : 서비스에 관련된 이미지 데이터셋을 생성하는 메인 함수입니다.
 
-# [utils.py] description
+## [utils.py] description
 
 **`utils.py`는 각종 지형 데이터를 다루는 함수들을 모아놓았습니다.**
 
@@ -91,7 +93,7 @@ imagesize=24(24권장, 32는 실험안해봤음)
 
 나머지함수들은 실행시 직접적으로 사용되지 않습니다. 
 
-# [train_model.py] description
+## [train_model.py] description
 
 **`train_model.py`는 유저가 직접적으로 실행하게 될 첫번째 파일입니다.**
 <br>
@@ -113,7 +115,7 @@ imagesize=24(24권장, 32는 실험안해봤음)
 `def train`
 : 모델을 훈련합니다 -> 훈련된 모델은 ../data/modeling/model에 저장됩니다. 
 
-# [test_model.py] description
+## [test_model.py] description
 
 **train_model 이후에 실행하게 될 파일입니다.** <br>
 **프롬프트에 원하는 날짜와 시간을 입력하면 해당 시점의 산불발생확률을 시각화하여 dbpath에 저장합니다. **<br>**-> 미래시점의 경우에는 원래는 추후 실서비스에서 매 30분마다 돌아가게 자동화하려고 기획하였기에 입력 시간 1시간30분, 2시간30분, 3시간30분 뒤의 확률을 계산합니다.(자동화는 구현하지 않았습니다)**<br>
