@@ -15,7 +15,7 @@ wiki에는 각 코드의 구성과 어떻게 동작되는지를 확인하실 수
 1. code폴더 안에 .env 파일을 생성해줍니다.<br>
 해당 .env에는 아래 키들이 반드시 기재되어 있어야 합니다.
 ```python
-API_1={공공데이터포털에서 발급받은 api key}
+API_1={공공데이터포털에서 발급받은 api key("" 쓰면 안됨}
 # https://www.data.go.kr/index.do
 filepath={폴더경로("" 쓰면 안됨)} ex) D:/firepredict
 db_path ={filepath하위폴더경로("" 쓰면 안됨)} ex) D:/firepredict/data/database
