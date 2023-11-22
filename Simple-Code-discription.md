@@ -21,8 +21,8 @@ filepath={폴더경로("" 쓰면 안됨)} ex) D:/firepredict
 db_path ={filepath하위폴더경로("" 쓰면 안됨)} ex) D:/firepredict/data/database
 imagesize=24(24권장, 32는 실험안해봤음)
 ```
-2.data/ASOS_HR에 구글드라이브에 업로드 되어 있는 파일 다운로드 받아 압축풀고 파일만 넣기. <br>
-3.data/geo_data에 구글드라이브에 업로드 되어 있는 raw 파일 다운로드받아 raw폴더채로 넣기.
+2.data/ASOS_Hr에 [구글드라이브](https://drive.google.com/file/d/1KfERjVehpwHckMcY6gKZHB8tRyKIegVM/view?usp=drive_link)에 업로드 되어 있는 파일 다운로드 받아 압축해제. <br>
+3.data/geo_data에 [구글드라이브](https://drive.google.com/file/d/1Kew7kQTDRqo_X_-T-rW06XjGvHvlBEMm/view?usp=drive_link)에 업로드 되어 있는 raw 파일 다운로드받아 압축해제
  
 # [tabular_dataset.py] description
 **`tabular_dataset.py`는 정형데이터를 수집 및 전처리하는 함수들이 담겨있는 파일입니다.** <br>
