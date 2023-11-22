@@ -17,13 +17,13 @@ wiki에는 각 코드의 구성과 어떻게 동작되는지를 확인하실 수
 폴더명들은 수정하면 안됩니다. 또한 .env에 경로를 입력할때 ""는 붙이지 않습니다.
 
 1. code폴더 안에 .env 파일을 생성해줍니다.<br>
-해당 .env에는 아래 키들이 반드시 기재되어 있어야 합니다.
+해당 .env에는 아래를 복사하여 수정하면 됩니다.
 ```python
 API_1={공공데이터포털에서 발급받은 api key("" 쓰면 안됨}
 # https://www.data.go.kr/index.do
 filepath={폴더경로("" 쓰면 안됨)} ex) D:/firepredict
 db_path ={filepath하위폴더경로("" 쓰면 안됨)} ex) D:/firepredict/data/database
-imagesize=24(24권장, 32는 실험안해봤음)
+image_size=24(24권장, 32는 실험안해봤음)
 ```
 2.data/ASOS_Hr에 [구글드라이브](https://drive.google.com/file/d/1KfERjVehpwHckMcY6gKZHB8tRyKIegVM/view?usp=drive_link)에 업로드 되어 있는 파일 다운로드 받아 압축해제. <br>
 3.data/geo_data에 [구글드라이브](https://drive.google.com/file/d/1Kew7kQTDRqo_X_-T-rW06XjGvHvlBEMm/view?usp=drive_link)에 업로드 되어 있는 raw 파일 다운로드받아 압축해제
